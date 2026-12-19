@@ -420,7 +420,7 @@
           <div><div class="stat-num">2</div><div class="stat-label" data-i18n-html="stat1">games live on<br>Google Play</div></div>
           <div><div class="stat-num">3</div><div class="stat-label" data-i18n-html="stat2">more games<br>on the way</div></div>
           <div><div class="stat-num">3</div><div class="stat-label" data-i18n-html="stat3">everyday<br>apps</div></div>
-          <div><div class="stat-num" id="stat-packs">57</div><div class="stat-label" data-i18n-html="stat4">3D asset packs<br>on itch.io</div></div>
+          <div><div class="stat-num" id="stat-packs">56</div><div class="stat-label" data-i18n-html="stat4">3D asset packs<br>on itch.io</div></div>
         </div>
       </div>
 
@@ -715,7 +715,6 @@
 const IMG = 'https://img.itch.zone/';
 const itchUrl = (p) => `https://${p.shop || 'voskoapps'}.itch.io/${p.slug}`;
 const PACKS = [
-  { slug: 'medieval-settlement-builder-kit', img: 'aW1nLzM0MjczMTI3LnBuZw==/315x250%23c/Ecovv1.png', cat: 'world', featured: 1, name: 'Medieval Settlement Builder Kit', desc: '16 buildings in 7 build stages, with villagers who build them and a working building system.' },
   { slug: 'shopping-mall-pack', img: 'aW1nLzMzNjgyMzE2LnBuZw==/315x250%23c/XGPaud.png', cat: 'world', featured: 1, name: 'Shopping Mall Pack', desc: '608 modular mall assets in 3 styles: modern, 80s/90s retro and abandoned.' },
   { slug: 'casino-lounge-kit', img: 'aW1nLzMzNTczNzQ0LnBuZw==/315x250%23c/ttIHS3.png', cat: 'world', featured: 1, name: 'Casino & Lounge Kit', desc: 'Slots that pay, roulette, card and dice tables that play, in a casino you can walk through.' },
   { slug: 'arcade-game-room', img: 'aW1nLzMyNTcxNTE5LnBuZw==/315x250%23c/ev0hei.png', cat: 'world', featured: 1, name: 'Arcade & Game Room', desc: '116 arcade models with playable bowling, claw machine, foosball and air hockey.' },
@@ -725,7 +724,7 @@ const PACKS = [
   { slug: 'cute-creatures-pack', img: 'aW1nLzMzNDI2NTU0LnBuZw==/315x250%23c/3JGnLr.png', cat: 'characters', featured: 1, name: 'Cute Creatures', desc: '59 chubby critters and 15 bosses, all animated and ready for battle.' },
   { slug: 'cube-critters', img: 'aW1nLzMzNjg4MDk5LnBuZw==/315x250%23c/UPu6QP.png', cat: 'characters', featured: 1, name: 'Cube Critters', desc: '100 rigged cube animals with 37 wardrobe items and a demo park.' },
   { slug: 'modern-home-interior', shop: 'huize-welzijn', img: 'aW1nLzMzMTI5MzY2LnBuZw==/315x250%23c/mic4sQ.png', cat: 'world', featured: 1, name: 'Modern Home Interior', desc: '445 props: furniture, decor, kitchen, bathroom, lamps and plants.' },
-  { slug: 'minigolf-kit', shop: 'huize-welzijn', img: 'aW1nLzMzNDAzMjQ2LnBuZw==/315x250%23c/EjiYG8.png', cat: 'world', name: 'Minigolf Kit', desc: 'Glow golf with 36 holes, 9 themes, moving obstacles and a course builder.' },
+  { slug: 'minigolf-kit', shop: 'huize-welzijn', img: 'aW1nLzMzNDAzMjQ2LnBuZw==/315x250%23c/EjiYG8.png', cat: 'world', featured: 1, name: 'Minigolf Kit', desc: 'Glow golf with 36 holes, 9 themes, moving obstacles and a course builder.' },
   { slug: 'golf-course-kit', shop: 'huize-welzijn', img: 'aW1nLzMzMjg2OTY4LnBuZw==/315x250%23c/Ok%2BgIZ.png', cat: 'world', name: 'Golf Course Kit', desc: '18 holes, 202 models, a hole builder, ball physics and carts.' },
   { slug: 'basketball-court-kit', shop: 'huize-welzijn', img: 'aW1nLzMzMzA1MzMxLnBuZw==/315x250%23c/U5QF5B.png', cat: 'world', name: 'Basketball Court Kit', desc: '96 models with playable hoops, a court builder and ball physics.' },
   { slug: 'water-park-kit', shop: 'huize-welzijn', img: 'aW1nLzMzNTc3NzgxLnBuZw==/315x250%23c/iDJVYw.png', cat: 'world', name: 'Water Park Kit', desc: 'Water slides you can ride: 5 prebuilt slides, 2 towers and 80 modular pieces.' },
