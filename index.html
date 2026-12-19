@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://vosko-apps.com/">
 <meta property="og:title" content="Vosko Apps — Games, apps and 3D assets">
 <meta property="og:description" content="Cozy mobile games, everyday apps and game-ready 3D asset packs from an independent studio in the Netherlands.">
-<meta property="og:image" content="https://img.itch.zone/aW1nLzMyMjU3MDU0LnBuZw==/315x250%23c/AsB%2BY9.png">
+<meta property="og:image" content="https://img.itch.zone/aW1nLzMyNDUyNDE0LnBuZw==/315x250%23c/5lebFi.png">
 <meta name="theme-color" content="#FAF5EC">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23D8672E'/%3E%3Cstop offset='1' stop-color='%23E8B84B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M18 18l14 30 14-30' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -420,13 +420,13 @@
           <div><div class="stat-num">2</div><div class="stat-label" data-i18n-html="stat1">games live on<br>Google Play</div></div>
           <div><div class="stat-num">3</div><div class="stat-label" data-i18n-html="stat2">more games<br>on the way</div></div>
           <div><div class="stat-num">3</div><div class="stat-label" data-i18n-html="stat3">everyday<br>apps</div></div>
-          <div><div class="stat-num" id="stat-packs">33</div><div class="stat-label" data-i18n-html="stat4">3D asset packs<br>on itch.io</div></div>
+          <div><div class="stat-num" id="stat-packs">57</div><div class="stat-label" data-i18n-html="stat4">3D asset packs<br>on itch.io</div></div>
         </div>
       </div>
 
       <div class="hero-art" aria-hidden="true">
         <div class="mosaic">
-          <a href="https://voskoapps.itch.io/fantasy-weapons-arsenal" target="_blank" rel="noopener" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMyMjU3MDU0LnBuZw==/315x250%23c/AsB%2BY9.png" alt=""></a>
+          <a href="https://voskoapps.itch.io/fantasy-weapons-arsenal" target="_blank" rel="noopener" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMyNDUyNDE0LnBuZw==/315x250%23c/5lebFi.png" alt=""></a>
           <a href="https://voskoapps.itch.io/baby-dragons-pack" target="_blank" rel="noopener" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMyMTAxMDYwLnBuZw==/315x250%23c/NjJKqG.png" alt=""></a>
           <a href="https://voskoapps.itch.io/toy-town-bundle" target="_blank" rel="noopener" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMyMTg3MzMwLnBuZw==/315x250%23c/TJopJs.png" alt=""></a>
           <a href="https://voskoapps.itch.io/cozy-winter-cottages" target="_blank" rel="noopener" tabindex="-1"><img src="https://img.itch.zone/aW1nLzMyMjIwMDc2LnBuZw==/315x250%23c/zs9RKr.png" alt=""></a>
@@ -711,41 +711,66 @@
 // ── Asset packs on itch.io ─────────────────────────────────────────────
 // Add a new pack by adding a line here; the counts and filters update themselves.
 // cat: 'characters' | 'weapons' | 'world'. featured: shown in the default "Featured" view.
+// shop: the itch.io account, when it is not voskoapps.
 const IMG = 'https://img.itch.zone/';
-const ITCH = 'https://voskoapps.itch.io/';
+const itchUrl = (p) => `https://${p.shop || 'voskoapps'}.itch.io/${p.slug}`;
 const PACKS = [
-  { slug: 'fantasy-weapons-arsenal', img: 'aW1nLzMyMjU3MDU0LnBuZw==/315x250%23c/AsB%2BY9.png', cat: 'weapons', featured: 1, name: 'Fantasy Weapons Arsenal', desc: '80 weapons and shields in 10 styles, with LODs and combat scripts.' },
-  { slug: 'toy-town-bundle', img: 'aW1nLzMyMTg3MzMwLnBuZw==/315x250%23c/TJopJs.png', cat: 'world', featured: 1, name: 'Toy Town Bundle', desc: '23 buildings, 5 village props, 25 furniture pieces and 7 paintings.' },
+  { slug: 'medieval-settlement-builder-kit', img: 'aW1nLzM0MjczMTI3LnBuZw==/315x250%23c/Ecovv1.png', cat: 'world', featured: 1, name: 'Medieval Settlement Builder Kit', desc: '16 buildings in 7 build stages, with villagers who build them and a working building system.' },
+  { slug: 'shopping-mall-pack', img: 'aW1nLzMzNjgyMzE2LnBuZw==/315x250%23c/XGPaud.png', cat: 'world', featured: 1, name: 'Shopping Mall Pack', desc: '608 modular mall assets in 3 styles: modern, 80s/90s retro and abandoned.' },
+  { slug: 'casino-lounge-kit', img: 'aW1nLzMzNTczNzQ0LnBuZw==/315x250%23c/ttIHS3.png', cat: 'world', featured: 1, name: 'Casino & Lounge Kit', desc: 'Slots that pay, roulette, card and dice tables that play, in a casino you can walk through.' },
+  { slug: 'arcade-game-room', img: 'aW1nLzMyNTcxNTE5LnBuZw==/315x250%23c/ev0hei.png', cat: 'world', featured: 1, name: 'Arcade & Game Room', desc: '116 arcade models with playable bowling, claw machine, foosball and air hockey.' },
+  { slug: 'carnival-boardwalk-kit', shop: 'huize-welzijn', img: 'aW1nLzMzNjQ5NTkzLnBuZw==/315x250%23c/PTInC9.png', cat: 'world', featured: 1, name: 'Carnival & Boardwalk Kit', desc: 'Stall games you can win, rides that run and bumper cars you drive.' },
+  { slug: 'dark-fantasy-bestiary', img: 'aW1nLzMzOTgwMjE2LnBuZw==/315x250%23c/oXl8%2F5.png', cat: 'characters', featured: 1, name: 'Dark Fantasy Bestiary', desc: '11 realistic animated creatures, from a swamp hag to a 4.5 m frost giant.' },
+  { slug: 'medieval-armoury-megakit', img: 'aW1nLzMzMzYzNTM5LnBuZw==/315x250%23c/llcrFW.png', cat: 'weapons', featured: 1, name: 'Medieval Armoury MegaKit', desc: '500 realistic medieval weapons, armour pieces, shields and props.' },
+  { slug: 'cute-creatures-pack', img: 'aW1nLzMzNDI2NTU0LnBuZw==/315x250%23c/3JGnLr.png', cat: 'characters', featured: 1, name: 'Cute Creatures', desc: '59 chubby critters and 15 bosses, all animated and ready for battle.' },
+  { slug: 'cube-critters', img: 'aW1nLzMzNjg4MDk5LnBuZw==/315x250%23c/UPu6QP.png', cat: 'characters', featured: 1, name: 'Cube Critters', desc: '100 rigged cube animals with 37 wardrobe items and a demo park.' },
+  { slug: 'modern-home-interior', shop: 'huize-welzijn', img: 'aW1nLzMzMTI5MzY2LnBuZw==/315x250%23c/mic4sQ.png', cat: 'world', featured: 1, name: 'Modern Home Interior', desc: '445 props: furniture, decor, kitchen, bathroom, lamps and plants.' },
+  { slug: 'minigolf-kit', shop: 'huize-welzijn', img: 'aW1nLzMzNDAzMjQ2LnBuZw==/315x250%23c/EjiYG8.png', cat: 'world', name: 'Minigolf Kit', desc: 'Glow golf with 36 holes, 9 themes, moving obstacles and a course builder.' },
+  { slug: 'golf-course-kit', shop: 'huize-welzijn', img: 'aW1nLzMzMjg2OTY4LnBuZw==/315x250%23c/Ok%2BgIZ.png', cat: 'world', name: 'Golf Course Kit', desc: '18 holes, 202 models, a hole builder, ball physics and carts.' },
+  { slug: 'basketball-court-kit', shop: 'huize-welzijn', img: 'aW1nLzMzMzA1MzMxLnBuZw==/315x250%23c/U5QF5B.png', cat: 'world', name: 'Basketball Court Kit', desc: '96 models with playable hoops, a court builder and ball physics.' },
+  { slug: 'water-park-kit', shop: 'huize-welzijn', img: 'aW1nLzMzNTc3NzgxLnBuZw==/315x250%23c/iDJVYw.png', cat: 'world', name: 'Water Park Kit', desc: 'Water slides you can ride: 5 prebuilt slides, 2 towers and 80 modular pieces.' },
+  { slug: 'construction-site-kit', shop: 'huize-welzijn', img: 'aW1nLzMzMTcyMjk5LnBuZw==/315x250%23c/VulMIx.png', cat: 'world', name: 'Construction Site Kit', desc: 'An excavator, hauler, loader, roller, mixer and forklift that drive and work.' },
+  { slug: 'supermarket-kit', img: 'aW1nLzMyNjI5NjE4LnBuZw==/315x250%23c/mVhyju.png', cat: 'world', name: 'Supermarket Kit', desc: '279 realistic props: packaged products, fresh produce, fridges and a working checkout.' },
+  { slug: 'mushroom-grove', shop: 'huize-welzijn', img: 'aW1nLzMzMjkyMDc4LnBuZw==/315x250%23c/ZaMkXS.png', cat: 'world', name: 'Mushroom Grove', desc: '470 stylized mushrooms, mushroom houses, village, cave and forest props.' },
+  { slug: 'rpg-town-road-props', img: 'aW1nLzMzNjcyODQwLnBuZw==/315x250%23c/fuVQsH.png', cat: 'world', name: 'RPG Town & Road Props', desc: '156 realistic medieval props: lamps that light at dusk, signposts, fences and gates.' },
+  { slug: 'stylized-nature-painted-biome', img: 'aW1nLzMyNjI4ODkxLnBuZw==/315x250%23c/97d5QW.png', cat: 'world', name: 'Painted Nature Biome', desc: '89 hand-painted models: four-season trees, cliffs, water, terrain and a winter set.' },
+  { slug: 'tierup-kingdom', img: 'aW1nLzM0MjA4MjQzLnBuZw==/315x250%23c/JkVegr.png', cat: 'world', name: 'TierUp Kingdom', desc: '626 low-poly models that level up in 5 tiers, from wood to crystal.' },
+  { slug: 'camping-kit', shop: 'huize-welzijn', img: 'aW1nLzMzNTgxNDYwLnBuZw==/315x250%23c/lVDC5%2F.png', cat: 'world', name: 'Camping Kit', desc: '110 realistic props: tents with opening doors, campfires that burn and lanterns.' },
+  { slug: 'potions-and-alchemy', img: 'aW1nLzMyMzMyMDU3LnBuZw==/315x250%23c/YLQF9N.png', cat: 'world', name: 'Potions & Alchemy', desc: '374 models in two looks: potions with fill levels, broken bottles and an alchemy lab.' },
+  { slug: 'doors-gates-hatches', shop: 'huize-welzijn', img: 'aW1nLzMzMjMxMDMwLnBuZw==/315x250%23c/hY%2F%2F9H.png', cat: 'world', name: 'Doors, Gates & Hatches', desc: '51 working doors that open, close and lock with keys, with sounds.' },
+  { slug: 'dungeon-traps', img: 'aW1nLzMyNDc5MTY4LnBuZw==/315x250%23c/NdVMoH.png', cat: 'world', name: 'Dungeon Traps & Levers', desc: '24 animated traps: spikes, saws, crushers, pendulums and darts.' },
+  { slug: 'realistic-fire-vfx', img: 'aW1nLzMyNjY3ODI1LnBuZw==/315x250%23c/4Wzeid.png', cat: 'world', name: 'Realistic Fire VFX', desc: 'Fire you can shape: set the size, colour and wind, light it and put it out.' },
+  { slug: 'breakables', img: 'aW1nLzMyMzgwOTk4LmdpZg==/315x250%23c/5uR1%2Bs.gif', cat: 'world', name: 'Breakables', desc: '16 crates, barrels and pots that smash into real physics pieces.' },
+  { slug: 'psx-breakables', img: 'aW1nLzMyMzgyNjcwLmdpZg==/315x250%23c/FYA4%2Bh.gif', cat: 'world', name: 'PSX Breakables', desc: 'Retro low-poly crates, barrels and pots that smash into physics pieces.' },
+  { slug: 'drones-pack', img: 'aW1nLzMyNDc2MTIyLnBuZw==/315x250%23c/CDxrCK.png', cat: 'world', name: 'Drones Pack', desc: '8 realistic drones that patrol and follow, or that you fly yourself with an FPV camera.' },
+  { slug: 'orc-goblin-warband-13-animated-fighters-12-weapons-and-their-war-camp', img: 'aW1nLzMzOTcyNDU2LnBuZw==/315x250%23c/BM5t4S.png', cat: 'characters', name: 'Orc & Goblin Warband', desc: '13 animated fighters, 12 weapons and a 23-piece war camp.' },
+  { slug: 'horse-riding-pack', img: 'aW1nLzM0MDE0NzY1LmpwZw==/315x250%23c/%2BB0Wi%2F.jpg', cat: 'characters', name: 'Horse Riding Pack', desc: 'A low-poly horse in 6 coats and 2 riders who mount, ride, walk and run.' },
+  { slug: 'icy-baby-dragon', img: 'aW1nLzMzNTYzNjE3LnBuZw==/315x250%23c/z6E8OG.png', cat: 'characters', name: 'Icy Baby Dragon', desc: 'A rigged ice dragon with 22 animations, frost breath and 6 colours.' },
+  { slug: 'fantasy-arms', shop: 'huize-welzijn', img: 'aW1nLzMzNTU4OTQ4LnBuZw==/315x250%23c/xPc1du.png', cat: 'weapons', name: 'Fantasy Arms', desc: '120 unique swords, axes, maces and shields, each new and worn.' },
+  { slug: 'arcane-staves-spell-fx', shop: 'huize-welzijn', img: 'aW1nLzMzMTMxMDQzLnBuZw==/315x250%23c/28fgY3.png', cat: 'weapons', name: 'Arcane Staves & Spell FX', desc: '30 magic staffs with 46 spell effects and cast scripts.' },
+  { slug: 'armoury-forge-3d-generator', img: 'aW1nLzMzMzU0MzY4LnBuZw==/315x250%23c/niQ1NE.png', cat: 'weapons', name: 'Armoury Forge', desc: 'A generator for realistic medieval melee weapons: 18,000+ combinations.' },
+  { slug: 'fantasy-daggers', shop: 'huize-welzijn', img: 'aW1nLzMzMTkxNjY5LnBuZw==/315x250%23c/jgWxya.png', cat: 'weapons', name: 'Fantasy Daggers', desc: '18 realistic RPG daggers, each a design of its own.' },
+  { slug: 'orc-goblin-weapons', img: 'aW1nLzMyNjMyMjYwLnBuZw==/315x250%23c/yI2eZF.png', cat: 'weapons', name: 'Orc & Goblin Weapons', desc: '12 dark-fantasy weapons with PBR textures, 3 LODs and grip points.' },
+  { slug: 'arcade-free', img: 'aW1nLzMyNjMyODk0LnBuZw==/315x250%23c/IDog%2BF.png', cat: 'world', name: 'Free Arcade Cabinet & Air Hockey', desc: 'Free: a cabinet with a live screen and a playable air hockey table.' },
+  { slug: 'free-breakable-crate', img: 'aW1nLzMyMzgxNjc3LmdpZg==/315x250%23c/SknAA0.gif', cat: 'world', name: 'Free Breakable Crate', desc: 'Free: a wooden crate that smashes into real physics pieces.' },
+  { slug: 'psx-breakable-crate-free', img: 'aW1nLzMyMzgzMDA4LmdpZg==/315x250%23c/dcqppN.gif', cat: 'world', name: 'Free PSX Breakable Crate', desc: 'Free: a retro low-poly crate that smashes into physics pieces.' },
+  { slug: 'fantasy-weapons-arsenal', img: 'aW1nLzMyNDUyNDE0LnBuZw==/315x250%23c/5lebFi.png', cat: 'weapons', name: 'Fantasy Weapons Arsenal', desc: '80 weapons and shields in 10 styles, with LODs and combat scripts.' },
+  { slug: 'toy-town-bundle', img: 'aW1nLzMyMTg3MzMwLnBuZw==/315x250%23c/TJopJs.png', cat: 'world', name: 'Toy Town Bundle', desc: '23 buildings, 5 village props, 25 furniture pieces and 7 paintings.' },
   { slug: 'baby-dragons-pack', img: 'aW1nLzMyMTAxMDYwLnBuZw==/315x250%23c/NjJKqG.png', cat: 'characters', featured: 1, name: 'Baby Dragons Pack', desc: '10 cute rigged baby dragons with 15 animations each.' },
-  { slug: 'baby-dragon-eggs-pack', img: 'aW1nLzMyMTQwOTU2LnBuZw==/315x250%23c/oq%2BaNy.png', cat: 'characters', featured: 1, name: 'Baby Dragons + Hatching Eggs', desc: '10 dragons and their eggs: the egg bursts open and the dragon jumps out.' },
-  { slug: 'baby-unicorns-pack', img: 'aW1nLzMyMTUzMDU5LnBuZw==/315x250%23c/R2Mv3C.png', cat: 'characters', featured: 1, name: 'Baby Unicorns', desc: '3 rigged baby unicorns with 15 animations and horn magic.' },
-  { slug: 'baby-reindeer-pack', img: 'aW1nLzMyMTY3NjE0LnBuZw==/315x250%23c/0ygPMH.png', cat: 'characters', featured: 1, name: 'Baby Reindeer', desc: '8 rigged reindeer with 17 animations: walk, gallop, fly and sleep.' },
-  { slug: 'cozy-winter-cottages', img: 'aW1nLzMyMjIwMDc2LnBuZw==/315x250%23c/zs9RKr.png', cat: 'world', featured: 1, name: 'Cozy Winter Cottages', desc: '8 chubby snowy cottages with lit windows, wreaths and lights.' },
+  { slug: 'baby-dragon-eggs-pack', img: 'aW1nLzMyMTQwOTU2LnBuZw==/315x250%23c/oq%2BaNy.png', cat: 'characters', name: 'Baby Dragons + Hatching Eggs', desc: '10 dragons and their eggs: the egg bursts open and the dragon jumps out.' },
+  { slug: 'baby-unicorns-pack', img: 'aW1nLzMyMTUzMDU5LnBuZw==/315x250%23c/R2Mv3C.png', cat: 'characters', name: 'Baby Unicorns', desc: '3 rigged baby unicorns with 15 animations and horn magic.' },
+  { slug: 'baby-reindeer-pack', img: 'aW1nLzMyMTY3NjE0LnBuZw==/315x250%23c/0ygPMH.png', cat: 'characters', name: 'Baby Reindeer', desc: '8 rigged reindeer with 17 animations: walk, gallop, fly and sleep.' },
+  { slug: 'cozy-winter-cottages', img: 'aW1nLzMyMjIwMDc2LnBuZw==/315x250%23c/zs9RKr.png', cat: 'world', name: 'Cozy Winter Cottages', desc: '8 chubby snowy cottages with lit windows, wreaths and lights.' },
   { slug: 'christmas-market', img: 'aW1nLzMyMjAxODM0LnBuZw==/315x250%23c/bQ1oR6.png', cat: 'world', featured: 1, name: 'Christmas Market', desc: '29 festive props: stalls, a decorated tree, presents and snowmen.' },
   { slug: 'treasure-chests', img: 'aW1nLzMyMjUwNDIwLnBuZw==/315x250%23c/RNZZU%2F.png', cat: 'world', name: 'Treasure Chests', desc: '38 stylized and realistic chests with opening animations and a mimic.' },
   { slug: 'loot-treasure-pack-coins-gems-keys-jewelry', img: 'aW1nLzMyMTE5OTg4LnBuZw==/315x250%23c/kL1s2h.png', cat: 'world', name: 'Loot & Treasure', desc: '64 coins, gems, keys, rings, crowns and amulets, each with an icon.' },
   { slug: 'barrels-and-casks', img: 'aW1nLzMyMTYzMjcxLnBuZw==/315x250%23c/1qOqR5.png', cat: 'world', name: 'Barrels & Casks', desc: '24 painted and weathered barrels: full, empty, lidded or smashed.' },
-  { slug: 'toy-town-houses-pack', img: 'aW1nLzMyMTg2NjU5LnBuZw==/315x250%23c/2vkGwB.png', cat: 'world', name: 'Toy Town – Houses & Shops', desc: '23 cute toy-style buildings and 5 village props at real-world scale.' },
-  { slug: 'toy-town-cozy-interiors', img: 'aW1nLzMyMTg3MTYzLnBuZw==/315x250%23c/NFh3gF.png', cat: 'world', name: 'Toy Town – Cozy Interiors', desc: '25 furniture pieces and 7 framed paintings, with a demo room.' },
+  { slug: 'town-houses-pack', img: 'aW1nLzMyMTg2NjU5LnBuZw==/315x250%23c/2vkGwB.png', cat: 'world', name: 'Toy Town – Houses & Shops', desc: '23 cute toy-style buildings and 5 village props at real-world scale.' },
+  { slug: 'cozy-interiors', img: 'aW1nLzMyMTg3MTYzLnBuZw==/315x250%23c/NFh3gF.png', cat: 'world', name: 'Toy Town – Cozy Interiors', desc: '25 furniture pieces and 7 framed paintings, with a demo room.' },
   { slug: 'fantasy-swords-pack', img: 'aW1nLzMyMDYwNzk4LnBuZw==/315x250%23c/EYcTkX.png', cat: 'weapons', name: 'Fantasy Swords', desc: '10 game-ready swords with swing and hit effects.' },
-  { slug: 'fantasy-axes-pack', img: 'aW1nLzMyMDU3Mjg0LnBuZw==/315x250%23c/P4oTaS.png', cat: 'weapons', name: 'Fantasy Axes', desc: '10 one-handed axes with swing and hit effects.' },
-  { slug: 'bows-pack', img: 'aW1nLzMxODUzMjg4LnBuZw==/315x250%23c/7vMeHE.png', cat: 'weapons', name: 'Fantasy Bows', desc: '10 rigged bows with matching arrows.' },
-  { slug: 'fantasy-shields-pack', img: 'aW1nLzMyMDYxMTA1LnBuZw==/315x250%23c/DKBAq7.png', cat: 'weapons', name: 'Fantasy Shields', desc: '10 shields, modelled front and back, 4K PBR.' },
+  { slug: 'bows-pack', img: 'aW1nLzMyNDkzMTE2LnBuZw==/315x250%23c/2MN%2Fwl.png', cat: 'weapons', name: 'Fantasy Bows', desc: '10 rigged bows with matching arrows.' },
   { slug: 'medieval-helmets-pack', img: 'aW1nLzMyMTAyNzcxLnBuZw==/315x250%23c/mdLd4H.png', cat: 'weapons', name: 'Medieval Helmets', desc: '10 historical helmets in 33 variations, with LODs.' },
   { slug: 'baby-dragon-eggs', img: 'aW1nLzMyMTQwNTg3LnBuZw==/315x250%23c/ApE1cj.png', cat: 'characters', name: 'Baby Dragon Eggs', desc: '10 eggs that wobble, glow and burst open in 8 animated pieces.' },
-  { slug: 'baby-unicorn-sprinkle', img: 'aW1nLzMyMTUyOTEyLnBuZw==/315x250%23c/HqhyHW.png', cat: 'characters', name: 'Baby Unicorn Sprinkle', desc: 'A rainbow unicorn with 15 animations and horn magic.' },
-  { slug: 'baby-unicorn-blossom', img: 'aW1nLzMyMTUyNzI2LnBuZw==/315x250%23c/qNIMvw.png', cat: 'characters', name: 'Baby Unicorn Blossom', desc: 'A flower unicorn with 15 animations and horn magic.' },
-  { slug: 'baby-unicorn-luna', img: 'aW1nLzMyMTUyNjIzLnBuZw==/315x250%23c/YniSBK.png', cat: 'characters', name: 'Baby Unicorn Luna', desc: 'A starlight unicorn with 15 animations and horn magic.' },
-  { slug: 'baby-dragon-dune', img: 'aW1nLzMyMTE4OTIyLnBuZw==/315x250%23c/NXD6fC.png', cat: 'characters', name: 'Baby Dragon Dune', desc: 'A desert dragon with 15 animations and a sand breath.' },
-  { slug: 'baby-dragon-pebble', img: 'aW1nLzMyMTE4NjkxLnBuZw==/315x250%23c/02t2KW.png', cat: 'characters', name: 'Baby Dragon Pebble', desc: 'An earth dragon with 15 animations and a pebble breath.' },
-  { slug: 'baby-dragon-penny', img: 'aW1nLzMyMTE5MDQzLnBuZw==/315x250%23c/akmqXf.png', cat: 'characters', name: 'Baby Dragon Penny', desc: 'A gold dragon with 15 animations and a glitter breath.' },
-  { slug: 'baby-dragon-glimmer', img: 'aW1nLzMyMTE4NTY0LnBuZw==/315x250%23c/UMepci.png', cat: 'characters', name: 'Baby Dragon Glimmer', desc: 'A crystal dragon with 15 animations and a sparkle breath.' },
-  { slug: 'baby-dragon-nox', img: 'aW1nLzMyMTE4MjAzLnBuZw==/315x250%23c/MwPNO0.png', cat: 'characters', name: 'Baby Dragon Nox', desc: 'A night dragon with 15 animations and a stars breath.' },
-  { slug: 'baby-dragon-sparky', img: 'aW1nLzMyMTE4MDcyLnBuZw==/315x250%23c/t3pCNa.png', cat: 'characters', name: 'Baby Dragon Sparky', desc: 'A lightning dragon with 15 animations and a sparks breath.' },
-  { slug: 'baby-dragon-mossy', img: 'aW1nLzMyMTE3OTA2LnBuZw==/315x250%23c/RySBJ0.png', cat: 'characters', name: 'Baby Dragon Mossy', desc: 'A nature dragon with 15 animations and a leaves breath.' },
-  { slug: 'baby-dragon-flurry', img: 'aW1nLzMyMTExNTA0LnBuZw==/315x250%23c/XrjQ%2FG.png', cat: 'characters', name: 'Baby Dragon Flurry', desc: 'An ice dragon with 15 animations and a frost breath.' },
-  { slug: 'baby-dragon-nimbus', img: 'aW1nLzMyMTA2NTc1LnBuZw==/315x250%23c/Za8NIk.png', cat: 'characters', name: 'Baby Dragon Nimbus', desc: 'A cloud dragon with 15 animations and a cloud-puff breath.' },
-  { slug: 'baby-dragon-bubbles', img: 'aW1nLzMyMTA1MTc4LnBuZw==/315x250%23c/0zPN33.png', cat: 'characters', name: 'Baby Dragon Bubbles', desc: 'A water dragon with 15 animations and a bubbles breath.' },
   { slug: 'baby-dragon', img: 'aW1nLzMxODIzNzM1LnBuZw==/315x250%23c/UQ%2F6rq.png', cat: 'characters', name: 'Baby Dragon Classic', desc: 'A rigged baby dragon with 11 animations, 4 colours and 3 LODs.' },
 ];
 
@@ -801,11 +826,11 @@ const TRANSLATIONS = {
     footProducts: 'Producten', footFind: 'Vind ons', footLegal: 'Privacy & voorwaarden',
     footLine: 'Onafhankelijke studio · Nederland',
     fltFeatured: 'Uitgelicht', fltCharacters: 'Personages', fltWeapons: 'Wapens & bepantsering', fltWorld: 'Omgevingen & props', fltAll: 'Alles',
-    catCharacters: 'Personage', catWeapons: 'Wapens', catWorld: 'Omgeving', viewOnItch: 'Bekijk op itch.io',
+    catCharacters: 'Personage', catWeapons: 'Wapens', catWorld: 'Omgeving & props', viewOnItch: 'Bekijk op itch.io',
   },
   en: {
     fltFeatured: 'Featured', fltCharacters: 'Characters', fltWeapons: 'Weapons & armour', fltWorld: 'Environments & props', fltAll: 'All',
-    catCharacters: 'Character', catWeapons: 'Weapons', catWorld: 'Environment', viewOnItch: 'View on itch.io',
+    catCharacters: 'Character', catWeapons: 'Weapons', catWorld: 'Environment & props', viewOnItch: 'View on itch.io',
   },
 };
 
@@ -838,7 +863,7 @@ function renderFilters() {
 function renderGrid() {
   const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>';
   document.getElementById('asset-grid').innerHTML = packsFor(filter).map((p) => `
-    <a class="asset-card" href="${ITCH + p.slug}" target="_blank" rel="noopener">
+    <a class="asset-card" href="${itchUrl(p)}" target="_blank" rel="noopener">
       <div class="asset-thumb"><img src="${IMG + p.img}" alt="${esc(p.name)}" loading="lazy" width="315" height="250"></div>
       <div class="asset-body">
         <div class="asset-cat">${t('cat' + cap(p.cat))}</div>
